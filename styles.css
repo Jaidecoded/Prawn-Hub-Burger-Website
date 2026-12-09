@@ -52,7 +52,7 @@
 .food-grid{grid-template-columns:repeat(4,minmax(0,1fr))}
 .food-card{min-width:0}
 .food-card-image{overflow:hidden}
-.steak .food-card-image{background-image:url("https://images.unsplash.com/photo-154 view?auto=format&fit=crop&w=800&q=85")}
+.steak .food-card-image{background-image:url("https://images.unsplash.com/photo-1600891964599-f61ba0e24092?auto=format&fit=crop&w=800&q=85")}
 .food-card:hover .food-card-image{filter:saturate(1.08)}
 .menu-note{line-height:1.7;max-width:620px}
 .hero-video{background:#24211d}
