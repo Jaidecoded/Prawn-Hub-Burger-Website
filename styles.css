@@ -2,3 +2,21 @@
 @media(max-width:800px){.site-header{height:74px;padding:0 6%}.menu-toggle{display:flex;flex-direction:column;gap:6px;background:none;border:0;padding:10px}.menu-toggle span{display:block;width:24px;height:2px;background:var(--paper)}.nav{display:none;position:absolute;top:74px;left:0;right:0;background:#171714;padding:25px 6% 30px;flex-direction:column;align-items:stretch;gap:23px;border-bottom:1px solid var(--line)}.nav.open{display:flex}.nav-order{text-align:center}.hero{grid-template-columns:1fr;padding:65px 6% 60px;gap:45px}.hero-visual{height:390px;margin:0 12px 15px 0}.hero-photo{right:5%}.hero-foot{margin-top:48px}.hero-index{right:6%;bottom:15px}.section-pad{padding:75px 6%}.section-top{align-items:flex-start;flex-direction:column;gap:12px}.food-grid{grid-template-columns:1fr 1fr}.food-card:last-child{display:none}.food-card-image{height:240px}.statement{grid-template-columns:1fr}.statement-image{min-height:350px}.statement-copy{padding:70px 8%}.find-section{align-items:flex-start;flex-direction:column}.footer{padding:30px 6%;flex-wrap:wrap}.footer>span{display:none}}
 @media(max-width:480px){.announcement{font-size:8px}.announcement-location{margin-left:4px}.hero{padding-top:55px}.hero h1{font-size:58px}.hero-lede{font-size:14px}.hero-actions{gap:18px;flex-wrap:wrap}.hero-actions .button{padding:16px}.hero-visual{height:320px}.round-stamp{width:82px;height:82px;font-size:8px;right:-9px}.photo-tag{font-size:9px;padding:13px 15px}.food-grid{grid-template-columns:1fr}.food-card:last-child{display:block}.food-card-image{height:260px}.food-card-bottom{padding:18px}.statement-image{min-height:290px}.statement-copy h2{font-size:58px}.order-section h2{font-size:66px}.order-decoration{right:-80px;top:10px}.footer{gap:18px}.footer>div{width:100%;order:3}.footer>small{margin-left:auto}}
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*,*:before,*:after{transition:none!important;animation:none!important}}
+
+/* Motion-led hero: cinematic seafood footage + floating orange prawns */
+.hero{isolation:isolate}
+.hero-video{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;border-radius:2px;filter:brightness(.78) saturate(1.08);z-index:0}
+.hero-photo{display:none}
+.hero-visual:before{content:"";position:absolute;inset:0 7% 0 0;background:linear-gradient(90deg,rgba(17,17,15,.14),transparent 60%),linear-gradient(0deg,rgba(17,17,15,.28),transparent 55%);z-index:1;pointer-events:none}
+.photo-tag,.round-stamp{z-index:2}
+.shrimp-scene{position:absolute;inset:0;z-index:0;pointer-events:none;overflow:hidden}
+.floating-shrimp{position:absolute;width:clamp(105px,15vw,220px);height:auto;opacity:.9;filter:drop-shadow(0 12px 22px rgba(255,121,0,.13))}
+.shrimp-one{top:8%;left:43%;animation:shrimp-drift 13s ease-in-out infinite}
+.shrimp-two{width:clamp(75px,10vw,145px);top:62%;left:3%;opacity:.52;transform:rotate(155deg);animation:shrimp-drift-two 17s ease-in-out infinite}
+.shrimp-bubble{position:absolute;border:1px solid rgba(255,153,0,.5);border-radius:50%;width:10px;height:10px;animation:bubble-rise 8s linear infinite}
+.bubble-a{left:48%;bottom:4%}.bubble-b{left:72%;bottom:10%;width:6px;height:6px;animation-delay:2s}.bubble-c{left:24%;bottom:2%;width:14px;height:14px;animation-delay:4s}
+@keyframes shrimp-drift{0%,100%{transform:translate3d(0,0,0) rotate(-8deg)}50%{transform:translate3d(24px,-20px,0) rotate(3deg)}}
+@keyframes shrimp-drift-two{0%,100%{transform:translate3d(0,0,0) rotate(155deg)}50%{transform:translate3d(18px,-22px,0) rotate(170deg)}}
+@keyframes bubble-rise{0%{transform:translateY(0) scale(.6);opacity:0}20%{opacity:.7}100%{transform:translateY(-360px) scale(1.2);opacity:0}}
+@media(max-width:800px){.shrimp-one{left:54%;top:3%;width:135px}.shrimp-two{left:0;top:65%;width:90px}}
+@media(prefers-reduced-motion:reduce){.floating-shrimp,.shrimp-bubble{animation:none}}
