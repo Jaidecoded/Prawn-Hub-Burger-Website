@@ -82,3 +82,11 @@
  .hero-index{bottom:20px;right:6%}
 }
 @media(max-width:480px){.hero{min-height:650px;padding-top:82px}.hero-copy{padding-bottom:65px}.hero-background-video{object-position:62% center;opacity:.52}.hero h1{font-size:clamp(52px,14vw,68px)}}
+
+
+/* Symmetrical ticker strip: centred content with matching side insets */
+.ticker{display:flex;align-items:center;justify-content:center;min-height:58px;padding:17px 7.2%;overflow:hidden}
+.ticker div{width:100%;max-width:1200px;margin:0 auto;text-align:center;word-spacing:normal;letter-spacing:.11em;line-height:1.5}
+.ticker i{margin:0 clamp(10px,2vw,22px)}
+@media(max-width:800px){.ticker{padding:16px 6%}.ticker div{font-size:12px;letter-spacing:.08em}}
+@media(max-width:480px){.ticker{padding:15px 6%}.ticker div{font-size:10px;letter-spacing:.06em}.ticker i{margin:0 8px}}
