@@ -43,3 +43,21 @@
  .shrimp-one{left:57%;top:49%;width:130px}
  .shrimp-two{left:3%;top:79%;width:90px}
 }
+
+
+/* Usability and responsive polish */
+:focus-visible{outline:3px solid var(--yellow);outline-offset:4px}
+.skip-link{position:fixed;left:16px;top:12px;z-index:20;padding:12px 16px;background:var(--yellow);color:var(--ink);font-weight:800;transform:translateY(-160%);transition:transform .2s}
+.skip-link:focus{transform:translateY(0)}
+.food-grid{grid-template-columns:repeat(4,minmax(0,1fr))}
+.food-card{min-width:0}
+.food-card-image{overflow:hidden}
+.steak .food-card-image{background-image:url("https://images.unsplash.com/photo-154 view?auto=format&fit=crop&w=800&q=85")}
+.food-card:hover .food-card-image{filter:saturate(1.08)}
+.menu-note{line-height:1.7;max-width:620px}
+.hero-video{background:#24211d}
+.hero-video::-webkit-media-controls{display:none!important}
+@media(max-width:1000px){.food-grid{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:800px){.food-grid{grid-template-columns:repeat(2,minmax(0,1fr))}.food-card:last-child{display:block}}
+@media(max-width:560px){.food-grid{grid-template-columns:1fr}.food-card-image{height:260px}.food-card:last-child{display:block}.footer{align-items:flex-start}.footer>small{width:100%;margin-left:0}}
+@media(hover:none){.food-card:hover .food-card-image{transform:none;filter:none}}
